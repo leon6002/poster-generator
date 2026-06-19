@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>OSYX Bao Hypervisor x Renesas 展会海报 - 质感背景版</title>
+    <style>
+        /* 强制锁定物理印刷尺寸，800mm x 2000mm */
+        @page { size: 800mm 2000mm; margin: 0; }
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            margin: 0;
+            padding: 100mm 60mm 80mm 60mm;
+            /* 新增：柔和的蓝灰渐变背景，从白到极浅的灰蓝，增加科技感和纵深感 */
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 40%, #e2e8f0 100%);
+            color: #1e293b;
+            width: 800mm;
+            height: 2000mm;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* 头部 */
+        .header-container { border-bottom: 8px solid #0f172a; padding-bottom: 70px; margin-bottom: 100px; }
+        .co-branding { display: flex; align-items: center; margin-bottom: 80px; }
+        .brand-logo { height: 215px; width: auto; }
+        .cross-icon { font-size: 130pt; color: #94a3b8; margin: 0 70px; padding-bottom: 15px; }
+        .main-title { font-size: 125pt; font-weight: 900; margin: 0 0 40px 0; }
+        .subtitle { font-size: 56pt; color: #475569; font-weight: 500; margin: 0; }
+
+        /* 标题统一样式 */
+        .section-title { font-size: 75pt; color: #004499; font-weight: 900; margin-top: 100px; margin-bottom: 80px; display: flex; align-items: center; }
+        .section-title::after { content: ""; flex: 1; height: 5px; background-color: #cbd5e1; margin-left: 50px; }
+
+        /* 优势列表 */
+        .advantages-list { list-style: none; padding: 0; margin: 0 0 120px 0; }
+        .advantages-list li { position: relative; padding-left: 80px; margin-bottom: 70px; font-size: 45pt; color: #334155; line-height: 1.7; }
+        .advantages-list li::before { content: "■"; position: absolute; left: 0; top: 5px; color: #004499; font-size: 50pt; }
+        .advantages-list li strong { color: #0f172a; font-size: 48pt; }
+
+        /* 解决方案区 */
+        .solution-subtitle { font-size: 55pt; font-weight: 900; margin: 0 0 60px 0; border-left: 10px solid #0f172a; padding-left: 30px; }
+        /* 架构图容器背景改为纯白，以在灰蓝背景中凸显出来 */
+        .arch-container { background: #ffffff; border: 4px solid #cbd5e1; border-radius: 20px; padding: 60px; margin-bottom: 100px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
+        .full-width-img { width: 100%; height: auto; border-radius: 12px; }
+
+        /* 网关架构图专用容器 (上下布局) */
+        .gateway-layout {
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+        }
+        .gateway-img-wrapper { width: 100%; }
+        
+        .gateway-text-wrapper { 
+            width: 100%; 
+            background: #f8fafc; 
+            padding: 50px 60px; 
+            border-radius: 16px; 
+            border: 3px dashed #94a3b8; 
+        }
+        .gateway-text-wrapper h4 { font-size: 45pt; margin: 0 0 25px 0; color: #004499; }
+        .gateway-text-wrapper p { font-size: 38pt; color: #475569; line-height: 1.6; margin: 0; }
+
+        /* 页脚 */
+        .footer { margin-top: auto; text-align: center; border-top: 4px solid #cbd5e1; padding-top: 50px; font-size: 32pt; color: #64748b; font-weight: 600; }
+    </style>
+</head>
+<body>
+
+    <div class="header-container">
+        <div class="co-branding">
+            <img src="./img/osyx.svg" alt="OSYX" class="brand-logo">
+            <span class="cross-icon">×</span>
+            <img src="./img/renesas.svg" alt="Renesas" class="brand-logo" style="height: 230px;">
+        </div>
+        <h1 class="main-title">Bao Hypervisor 虚拟化方案</h1>
+        <p class="subtitle">基于 Renesas RH850 面向区域控制器的静态分区解决方案</p>
+    </div>
+
+    <div class="section-title">产品优势</div>
+    <ul class="advantages-list">
+        <li><strong>Type-1 静态分区虚拟化：</strong>从零设计、面向实时与混合关键性系统的轻量级 Hypervisor。裸机直运行，无宿主 OS，提供强大的空间与时间双重隔离。</li>
+        <li><strong>极致轻量与安全可靠：</strong>可信计算基 (TCB) 小于 10k LoC，采用 MISRA-friendly C 语言编写，极易进行代码审计与功能安全认证。</li>
+        <li><strong>广泛的异构生态兼容：</strong>无缝覆盖车规与新兴架构 (RH850/ARMv8-A/v7-A)，广泛支持 Linux、RTOS、AutoSar OS 等客户操作系统。</li>
+        <li><strong>真正的开源且无锁定：</strong>核心代码采用宽松的 Apache 2.0 协议，无软件授权费，拒绝供应商锁定，加速客户量产落地。</li>
+    </ul>
+
+    <div class="section-title">解决方案</div>
+    <h3 class="solution-subtitle">动力域混合关键性架构 (U2B24-E)</h3>
+    <div class="arch-container">
+        <img src="./img/arch.png" alt="动力域架构" class="full-width-img">
+    </div>
+
+    <h3 class="solution-subtitle">基于 U2A8 的虚拟化区域网关与车身控制器方案</h3>
+    <div class="arch-container">
+        <div class="gateway-layout">
+            <div class="gateway-img-wrapper">
+                <img src="./img/gateway.png" alt="网关架构" class="full-width-img">
+            </div>
+            <div class="gateway-text-wrapper">
+                <h4>深度融合与高效通信</h4>
+                <p>利用 <strong>VirtIO CAN</strong> 和以太网驱动，实现网关与车身域控、电池管理 (BMS) 在单芯片上的深度融合。通过架构优化消除跨核自旋锁 (Spinlocks) 争用，在显著降低网关 CPU 负载的同时，确保了高确定性的实时通信性能，并为未来多核 MCU 架构升级提供了无缝扩展能力。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        © OSYX TECHNOLOGIES · DEVELOPING A SAFER, HEALTHIER, GREENER, AND SMARTER WORLD WITH RENESAS.
+    </div>
+
+</body>
+</html>
