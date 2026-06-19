@@ -29,8 +29,8 @@ def generate_pdf():
         # 核心导出配置
         page.pdf(
             path=OUTPUT_PDF,
-            width="800mm",          # 强制设定易拉宝宽度 80cm
-            height="2000mm",        # 强制设定易拉宝高度 200cm
+            width="600mm",            # 海报宽度 60cm
+            height="900mm",           # 海报高度 90cm
             print_background=True,  # 必须开启，否则没有科技感背景色
             margin={"top": "0", "right": "0", "bottom": "0", "left": "0"} # 强制无白边
         )

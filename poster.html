@@ -2,69 +2,88 @@
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>OSYX Bao Hypervisor x Renesas 展会海报 - 质感背景版</title>
+    <title>OSYX Bao Hypervisor x Renesas 展会海报 60x90</title>
     <style>
-        /* 强制锁定物理印刷尺寸，800mm x 2000mm */
-        @page { size: 800mm 2000mm; margin: 0; }
+        /* 强制锁定物理印刷尺寸，600mm x 900mm 标准海报 */
+        @page { size: 600mm 900mm; margin: 0; }
         * { box-sizing: border-box; }
 
         body {
             font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
             margin: 0;
-            padding: 100mm 60mm 80mm 60mm;
-            /* 新增：柔和的蓝灰渐变背景，从白到极浅的灰蓝，增加科技感和纵深感 */
+            padding: 40mm 35mm 30mm 35mm;
             background: linear-gradient(180deg, #ffffff 0%, #f8fafc 40%, #e2e8f0 100%);
             color: #1e293b;
-            width: 800mm;
-            height: 2000mm;
+            width: 600mm;
+            height: 900mm;
             display: flex;
             flex-direction: column;
         }
 
-        /* 头部 */
-        .header-container { border-bottom: 8px solid #0f172a; padding-bottom: 70px; margin-bottom: 100px; }
-        .co-branding { display: flex; align-items: center; margin-bottom: 80px; }
-        .brand-logo { height: 215px; width: auto; }
-        .cross-icon { font-size: 130pt; color: #94a3b8; margin: 0 70px; padding-bottom: 15px; }
-        .main-title { font-size: 125pt; font-weight: 900; margin: 0 0 40px 0; }
-        .subtitle { font-size: 56pt; color: #475569; font-weight: 500; margin: 0; }
-
-        /* 标题统一样式 */
-        .section-title { font-size: 75pt; color: #004499; font-weight: 900; margin-top: 100px; margin-bottom: 80px; display: flex; align-items: center; }
-        .section-title::after { content: ""; flex: 1; height: 5px; background-color: #cbd5e1; margin-left: 50px; }
-
-        /* 优势列表 */
-        .advantages-list { list-style: none; padding: 0; margin: 0 0 120px 0; }
-        .advantages-list li { position: relative; padding-left: 80px; margin-bottom: 70px; font-size: 45pt; color: #334155; line-height: 1.7; }
-        .advantages-list li::before { content: "■"; position: absolute; left: 0; top: 5px; color: #004499; font-size: 50pt; }
-        .advantages-list li strong { color: #0f172a; font-size: 48pt; }
-
-        /* 解决方案区 */
-        .solution-subtitle { font-size: 55pt; font-weight: 900; margin: 0 0 60px 0; border-left: 10px solid #0f172a; padding-left: 30px; }
-        /* 架构图容器背景改为纯白，以在灰蓝背景中凸显出来 */
-        .arch-container { background: #ffffff; border: 4px solid #cbd5e1; border-radius: 20px; padding: 60px; margin-bottom: 100px; box-shadow: 0 20px 40px rgba(0,0,0,0.05); }
-        .full-width-img { width: 100%; height: auto; border-radius: 12px; }
-
-        /* 网关架构图专用容器 (上下布局) */
-        .gateway-layout {
-            display: flex;
-            flex-direction: column;
-            gap: 50px;
+        /* ===== 头部 ===== */
+        .header-container {
+            border-bottom: 4px solid #0f172a;
+            padding-bottom: 25px;
+            margin-bottom: 30px;
         }
+        .co-branding { display: flex; align-items: center; margin-bottom: 22px; }
+        .brand-logo { height: 28mm; width: auto; }
+        .cross-icon { font-size: 36pt; color: #94a3b8; margin: 0 22px; }
+        .main-title { font-size: 36pt; font-weight: 900; margin: 0 0 12px 0; }
+        .subtitle { font-size: 18pt; color: #475569; font-weight: 500; margin: 0; }
+
+        /* ===== 通用标题 ===== */
+        .section-title {
+            font-size: 26pt; color: #004499; font-weight: 900;
+            margin-top: 28px; margin-bottom: 18px;
+            display: flex; align-items: center;
+        }
+        .section-title::after {
+            content: ""; flex: 1; height: 3px; background-color: #cbd5e1; margin-left: 18px;
+        }
+
+        /* ===== 优势列表 ===== */
+        .advantages-list { list-style: none; padding: 0; margin: 0 0 24px 0; }
+        .advantages-list li {
+            position: relative; padding-left: 26px; margin-bottom: 14px;
+            font-size: 14pt; color: #334155; line-height: 1.6;
+        }
+        .advantages-list li::before {
+            content: "■"; position: absolute; left: 0; top: 2px;
+            color: #004499; font-size: 12pt;
+        }
+        .advantages-list li strong { color: #0f172a; font-size: 15pt; }
+
+        /* ===== 解决方案区 ===== */
+        .solution-subtitle {
+            font-size: 18pt; font-weight: 900;
+            margin: 0 0 14px 0; border-left: 5px solid #0f172a; padding-left: 12px;
+        }
+        .arch-container {
+            background: #ffffff; border: 2px solid #cbd5e1;
+            border-radius: 12px; padding: 18px;
+            margin-bottom: 22px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+        }
+        .full-width-img { width: 100%; height: auto; border-radius: 8px; }
+
+        /* ===== 网关架构图 ===== */
+        .gateway-layout { display: flex; flex-direction: column; gap: 14px; }
         .gateway-img-wrapper { width: 100%; }
-        
-        .gateway-text-wrapper { 
-            width: 100%; 
-            background: #f8fafc; 
-            padding: 50px 60px; 
-            border-radius: 16px; 
-            border: 3px dashed #94a3b8; 
+        .gateway-text-wrapper {
+            width: 100%; background: #f8fafc;
+            padding: 14px 18px; border-radius: 10px;
+            border: 2px dashed #94a3b8;
         }
-        .gateway-text-wrapper h4 { font-size: 45pt; margin: 0 0 25px 0; color: #004499; }
-        .gateway-text-wrapper p { font-size: 38pt; color: #475569; line-height: 1.6; margin: 0; }
+        .gateway-text-wrapper h4 { font-size: 14pt; margin: 0 0 8px 0; color: #004499; }
+        .gateway-text-wrapper p { font-size: 12pt; color: #475569; line-height: 1.6; margin: 0; }
 
-        /* 页脚 */
-        .footer { margin-top: auto; text-align: center; border-top: 4px solid #cbd5e1; padding-top: 50px; font-size: 32pt; color: #64748b; font-weight: 600; }
+        /* ===== 页脚 ===== */
+        .footer {
+            margin-top: auto; text-align: center;
+            border-top: 2px solid #cbd5e1; padding-top: 16px;
+            font-size: 11pt; color: #64748b; font-weight: 600;
+        }
     </style>
 </head>
 <body>
@@ -73,7 +92,7 @@
         <div class="co-branding">
             <img src="./img/osyx.svg" alt="OSYX" class="brand-logo">
             <span class="cross-icon">×</span>
-            <img src="./img/renesas.svg" alt="Renesas" class="brand-logo" style="height: 230px;">
+            <img src="./img/renesas.svg" alt="Renesas" class="brand-logo">
         </div>
         <h1 class="main-title">Bao Hypervisor 虚拟化方案</h1>
         <p class="subtitle">基于 Renesas RH850 面向区域控制器的静态分区解决方案</p>
